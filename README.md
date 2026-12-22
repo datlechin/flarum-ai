@@ -1,6 +1,6 @@
 # AI
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/datlechin/flarum-ai/blob/main/LICENSE) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-ai.svg)](https://packagist.org/packages/datlechin/flarum-ai) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-ai.svg)](https://packagist.org/packages/datlechin/flarum-ai) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-ai.svg)](https://packagist.org/packages/datlechin/flarum-ai) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-ai.svg)](https://packagist.org/packages/datlechin/flarum-ai) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
 
 Connects Flarum to a model provider: OpenAI, Anthropic, Google Gemini, or any server with an OpenAI-compatible API, such as OpenRouter, Groq, DeepSeek or a local Ollama.
 
@@ -114,6 +114,10 @@ A driver implements `Datlechin\Ai\Driver\DriverInterface`:
 - `generate()` and `stream()`.
 
 Extending `Datlechin\Ai\Driver\HttpDriver` gives it the shared HTTP client, provider error messages and a server-sent events reader. The chosen model is stored in `datlechin-ai.{name}.model`.
+
+## Sponsors
+
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
 
 ## Links
 
